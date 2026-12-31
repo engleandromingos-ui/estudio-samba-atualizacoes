@@ -1,0 +1,18 @@
+{
+ "tela": {
+  "versao": 1,
+  "arquivo": "telas/tela-1.html",
+  "sha256": "b422a7fc7f6c9ea6d568b28357a1c8939aebaf3932d6a889834da22b26c54ea2",
+  "precisaApp": 1
+ },
+ "app": {
+  "versao": 1,
+  "arquivo": "instalador/estudio-1.apk",
+  "sha256": "8195100e3ebc65f94b69b1d8e6f53bd40df0b5da55dc652f2587bb72d6c10d4d"
+ },
+ "novidades": [
+  "Primeira versão do aplicativo",
+  "Sons refeitos com gravações reais",
+  "Parceiro de composição"
+ ]
+}
